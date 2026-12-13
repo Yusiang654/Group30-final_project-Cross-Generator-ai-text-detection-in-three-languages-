@@ -1,0 +1,35 @@
+[15:12:04] Main run directory  : /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944
+[15:12:04] Latest extra run    : /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944/extra_stress_tests_20261210_120129
+[15:12:04] Outputs destination : /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944/detector_benchmark_20261211_151204
+[15:12:26] Extracted [upload1] first_test_datasets.zip (3308.3 KB | SHA256: 52b533d413b34208...)
+[15:12:32] Extracted [upload2] extra_test_2_datasets.zip (260.2 KB | SHA256: 03e37a4aa6d50908...)
+[15:12:39] Hardware Ready | Device: Tesla T4 (CC 7.5, 14.56 GB VRAM) | PyTorch: 2.14.1+cu130 | Transformers: 5.24.1
+[15:12:41] Loaded Saved Group-30 Predictions | Val: 359 | Main Test: 1495 | Extra Stress: 702
+[15:12:44] 100% Text Alignment Verified | Val: 359 + Main Test: 1495 + Extra Stress: 702 = 2556 total texts.
+[15:12:44] [Paradigm 1] Loading Zero-Shot Multilingual LM: Qwen/Qwen2.5-1.5B (torch.float16)...
+[15:15:57] [Paradigm 1] Finished Qwen/Qwen2.5-1.5B (2556 texts in 192.6s | Peak VRAM: 4.78 GB)
+[15:15:59]   -> Val ROC-AUC | Fast-DetectGPT: 0.5859 (tau*=-0.791) | Log-Likelihood: 0.6795 (tau*=-2.347)
+[15:15:59] Loading Pretrained HF Classifier: mrm8488/xlm-roberta-base-finetuned-HC3-mix ...
+[15:16:30] Finished mrm8488/xlm-roberta-base-finetuned-HC3-mix in 30.9s | max_len=512 | AI label: id2label_match (idx=1='ChatGPT')
+[15:16:31]   -> Scope Val ROC-AUC (en/id/zh): 0.6535 | Val Thr tau*=0.0075
+[15:16:31] Loading Pretrained HF Classifier: TrustSafeAI/RADAR-Vicuna-7B ...
+[15:17:49] Finished TrustSafeAI/RADAR-Vicuna-7B in 78.3s | max_len=512 | AI label: official_spec (idx=0, id2label={0: 'LABEL_0', 1: 'LABEL_1'})
+[15:17:51]   -> Scope Val ROC-AUC (en): 0.6300 | Val Thr tau*=0.0233
+[15:17:51] Loading Pretrained HF Classifier: Hello-SimpleAI/chatgpt-detector-roberta ...
+[15:18:17] Finished Hello-SimpleAI/chatgpt-detector-roberta in 26.1s | max_len=512 | AI label: id2label_match (idx=1='ChatGPT')
+[15:18:18]   -> Scope Val ROC-AUC (en): 0.5198 | Val Thr tau*=0.0254
+[15:18:18] Loading Pretrained HF Classifier: Hello-SimpleAI/chatgpt-detector-roberta-chinese ...
+[15:18:38] Finished Hello-SimpleAI/chatgpt-detector-roberta-chinese in 20.5s | max_len=512 | AI label: id2label_match (idx=1='ChatGPT')
+[15:18:39]   -> Scope Val ROC-AUC (zh): 0.5263 | Val Thr tau*=0.0026
+[15:18:40] Rendering 300-DPI Detector Benchmark Figures (Fig 8 & Fig 9)...
+[15:18:44] ==================================================================================
+[15:18:44] EXTERNAL DETECTOR BENCHMARK COMPLETE! Headline Unseen OOD ROC-AUC:
+[15:18:44]   - mDeBERTa-v3-base (Ours)                      | OOD ALL: 0.9817 (FPR@95%: 5.3%) | EN: 0.9855 | ZH: 0.9703
+[15:18:44]   - Char-TFIDF + LogReg (Ours Baseline)          | OOD ALL: 0.9160 (FPR@95%: 39.3%) | EN: 0.9155 | ZH: 0.9432
+[15:18:44]   - Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)       | OOD ALL: 0.6746 (FPR@95%: 91.7%) | EN: 0.5984 | ZH: 0.7770
+[15:18:44]   - Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)     | OOD ALL: 0.6239 (FPR@95%: 82.3%) | EN: 0.5255 | ZH: 0.7304
+[15:18:44]   - XLM-R-HC3 (Multilingual Pretrained)          | OOD ALL: 0.6536 (FPR@95%: 90.0%) | EN: 0.6867 | ZH: 0.5667
+[15:18:44]   - RADAR-Vicuna-7B (NeurIPS'23, EN-trained)     | OOD ALL: 0.4318 (FPR@95%: 93.7%) | EN: 0.5080 | ZH: 0.2894
+[15:18:44]   - HC3-RoBERTa-EN (Hello-SimpleAI, EN)          | OOD ALL: 0.5170 (FPR@95%: 94.3%) | EN: 0.5752 | ZH: 0.4791
+[15:18:44]   - HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)          | OOD ALL: 0.5135 (FPR@95%: 90.3%) | EN: 0.4495 | ZH: 0.5584
+[15:18:44] ==================================================================================

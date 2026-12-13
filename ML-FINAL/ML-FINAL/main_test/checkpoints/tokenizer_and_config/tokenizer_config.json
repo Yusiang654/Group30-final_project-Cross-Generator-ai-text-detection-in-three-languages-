@@ -1,0 +1,18 @@
+{
+  "model_name": "microsoft/mdeberta-v3-base",
+  "tokenizer_class": "DebertaV2Tokenizer",
+  "backend": "NativeSentencePieceProcessor",
+  "do_lower_case": false,
+  "vocab_size": 250101,
+  "pad_token_id": 0,
+  "cls_token_id": 1,
+  "sep_token_id": 2,
+  "unk_token_id": 3,
+  "first_5_pieces": [
+    "[PAD]",
+    "[CLS]",
+    "[SEP]",
+    "[UNK]",
+    "<0x00>"
+  ]
+}

@@ -1,0 +1,24 @@
+[15:35:04] Located saved trained run on Drive : /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944
+[15:35:04] Final outputs will be saved to     : /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944/scenario_c_human_edited_20261212_153504
+[15:35:17] Uploaded & extracted human_edited_datasets.zip (19.5 KB | SHA256: ffae4877c70a9f65...)
+[15:35:27] Hardware Ready | Device: Tesla T4 (CC 7.5, 14.56 GB VRAM) | PyTorch: 2.14.1+cu130 | Precision: FP32 (DeBERTa-v3 T4-safe)
+[15:35:27] Staging checkpoint & reference predictions from Google Drive -> Local NVMe SSD...
+[15:35:32]   Streaming best_mdeberta_v3_detector.pt:  27% (288/1061 MB | 54.5 MB/s)
+[15:35:39]   Streaming best_mdeberta_v3_detector.pt:  51% (544/1061 MB | 46.2 MB/s)
+[15:35:42]   Streaming best_mdeberta_v3_detector.pt:  75% (800/1061 MB | 53.2 MB/s)
+[15:35:46]   Streaming best_mdeberta_v3_detector.pt: 100% (1061/1061 MB | 56.4 MB/s)
+[15:35:46] Streamed best_mdeberta_v3_detector.pt (1061.4 MB) in 18.82s (56.4 MB/s)
+[15:35:49] Loaded .pt checkpoint from local SSD in 0.02s.
+[15:35:49] Restored Exact Calibration | Model: microsoft/mdeberta-v3-base (Epoch 3) | T*=0.5347 | Val Macro-F1 Thr tau*=0.8740
+[15:36:04] mDeBERTa-v3-base weights loaded offline (strict=True) cleanly!
+[15:36:06] Char-TFIDF Baseline Loaded | Available: True | Val Thr=0.4840
+[15:36:06] Loaded human_edited_en.csv    -> 10 paired human-edited AI texts (en) | 100% test ID match
+[15:36:06] Loaded human_edited_id.csv    -> 10 paired human-edited AI texts (id) | 100% test ID match
+[15:36:06] Loaded human_edited_zh.csv    -> 10 paired human-edited AI texts (zh) | 100% test ID match
+[15:36:06] Total Scenario C pairs ready: 30 | Mean edit intensity: 75.8% | Mean length ratio: 0.95x
+[15:36:08] Inference Done in 1.85s | Peak VRAM: 2.44 GB | Original-Text Reproducibility Check max |T4_FP32 - L4_BF16| = 0.08682
+[15:36:08] Rendering 300-DPI Figure 10 (Scenario C: Human-Edited AI Robustness)...
+[15:36:10] ==================================================================================
+[15:36:10] SCENARIO C EVALUATION COMPLETE (mDeBERTa-v3-base @ Val Thr tau*):
+[15:36:10]   Overall (n=30) : Recall 96.7% -> 43.3% (-53.3%) | Evaded: 16/30 | Edited AUC vs Human: 0.9270
+[15:36:10] ==================================================================================

@@ -1,0 +1,22 @@
+{
+  "run_timestamp": "20261202_195944",
+  "uploaded_archive": "MLFinal_datasets.zip",
+  "uploaded_sha256": "af4f1b9efbef33bc50526bf2d158ae49fb2e998c1e7b2d28e11aaee1e96afd6a",
+  "gpu": "NVIDIA L4",
+  "compute_capability": "8.9",
+  "vram_gb": 22.03,
+  "peak_vram_gb": 12.483,
+  "elapsed_minutes": 6.86,
+  "best_epoch": 3,
+  "optimal_temperature": 0.5347,
+  "neural_validation_calibration": {
+    "tau_macro_f1": 0.874,
+    "val_best_macro_f1": 0.9937669282589069,
+    "tau_tpr95": 0.9957832098007202,
+    "val_fpr_at_tpr95": 0.0
+  },
+  "headline_seen_auc": 0.9994,
+  "headline_ood_auc": 0.9817,
+  "headline_seen_fpr95": 0.0,
+  "headline_ood_fpr95": 0.0533
+}

@@ -1,0 +1,34 @@
+[12:01:29] Located saved trained run on Drive : /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944
+[12:01:29] Final outputs will be saved to     : /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944/extra_stress_tests_20261210_120129
+[12:01:42] Uploaded & extracted G30_Extra_Eval_Datasets_v2.zip (260.2 KB | SHA256: 6ca079776b0e9bc2...)
+[12:01:50] Hardware Ready | Device: Tesla T4 (CC 7.5, 14.56 GB VRAM) | PyTorch: 2.14.1+cu130 | Inference Precision: FP32 (DeBERTa-v3 T4-safe)
+[12:01:50] Staging saved checkpoint & reference files sequentially from Google Drive -> Local NVMe SSD...
+[12:01:58]   Streaming best_mdeberta_v3_detector.pt:  27% (288/1061 MB | 34.9 MB/s)
+[12:02:03]   Streaming best_mdeberta_v3_detector.pt:  51% (544/1061 MB | 40.9 MB/s)
+[12:02:11]   Streaming best_mdeberta_v3_detector.pt:  75% (800/1061 MB | 38.1 MB/s)
+[12:02:17]   Streaming best_mdeberta_v3_detector.pt: 100% (1061/1061 MB | 39.2 MB/s)
+[12:02:17] Streamed best_mdeberta_v3_detector.pt (1061.4 MB) to local SSD in 27.07s (39.2 MB/s)
+[12:02:22] Loaded .pt checkpoint from local SSD in 0.02s.
+[12:02:22] Restored Exact Calibration | Model: microsoft/mdeberta-v3-base (Epoch 3) | T*=0.5347 | Val Macro-F1 Thr tau*=0.8740 | Val 95%-TPR Thr=0.9958
+[12:02:37] mDeBERTa-v3-base weights loaded offline (strict=True) and moved to GPU cleanly!
+[12:02:38] Char-TFIDF Baseline Loaded | Available: True | Val Macro-F1 Thr=0.4840
+[12:02:39] Loaded external_xlsum_en.csv        -> 100 BBC external human texts (en)
+[12:02:39] Loaded external_xlsum_id.csv        -> 100 BBC external human texts (id)
+[12:02:39] Loaded external_xlsum_zh.csv        -> 100 BBC external human texts (zh)
+[12:02:39] Loaded selfwritten_en.csv           ->  30 self-written pure human texts (en)
+[12:02:39] Loaded selfwritten_id.csv           ->  30 self-written pure human texts (id)
+[12:02:39] Loaded selfwritten_zh.csv           ->  30 self-written pure human texts (zh)
+[12:02:39] Loaded paraphrase_en.csv            -> 104 paraphrase A/B texts (en) | parent_id match: 104/104
+[12:02:39] Loaded paraphrase_id.csv            -> 104 paraphrase A/B texts (id) | parent_id match: 104/104
+[12:02:39] Loaded paraphrase_zh.csv            -> 104 paraphrase A/B texts (zh) | parent_id match: 104/104
+[12:02:39] Total new stress-test records ready for inference: 702
+[12:02:39] Tokenized 702 texts | max_len=364 subwords | truncated=0
+[12:02:50] mDeBERTa-v3-base Inference Done | 702 texts in 11.31s (62.1 texts/s) | Peak VRAM: 2.73 GB
+[12:02:51] Rendering 300-DPI Stress-Test Figures & Polished Fig 2 Heatmap...
+[12:02:58] ==================================================================================
+[12:02:58] EXTRA STRESS-TEST EVALUATION COMPLETE (mDeBERTa-v3-base @ Val Thr tau*):
+[12:02:58]   1. BBC External Human (n=300)  : FPR = 7.33% (at 0.50: 12.33%)
+[12:02:58]   2. Team Self-Written (n=90)    : FPR = 4.44% (at 0.50: 6.67%)
+[12:02:58]   3. Scenario A (AI->AI, n=156)  : TPR 91.03% -> 93.59% (ROC-AUC vs Human: 0.9976)
+[12:02:58]   4. Scenario B (Hum->AI, n=156) : Flagged-as-AI 0.64% -> 26.92%
+[12:02:58] ==================================================================================

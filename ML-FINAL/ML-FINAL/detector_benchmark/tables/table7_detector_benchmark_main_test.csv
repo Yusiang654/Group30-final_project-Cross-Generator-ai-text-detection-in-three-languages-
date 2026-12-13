@@ -1,0 +1,81 @@
+detector_key,detector_name,paradigm,scope,in_language_scope,slice,language,n_samples,roc_auc,fpr_at_95tpr,macro_f1_val_thr,macro_f1_default_050,tau_val_calibrated
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,Overall_Seen,ALL,895,0.9993837535014005,0.0,0.9837709662795968,0.9824509803921568,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,Overall_Unseen_OOD,ALL,900,0.9817499999999999,0.05333333333333334,0.8616777673164324,0.8945185185185185,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,Seen_EN,en,300,0.9994999999999999,0.0,0.981202771964561,0.9772681349767629,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,Seen_ID,id,295,0.9996923076923078,0.0,0.9924721853628662,0.9924721853628662,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,Seen_ZH,zh,300,0.9993500000000001,0.0,0.9777183600713013,0.9776108264092741,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,Unseen_OOD_EN,en,300,0.98545,0.07,0.8931420972644377,0.9128371507433054,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,Unseen_OOD_ID,id,300,0.990025,0.03,0.8942420681551116,0.9247842022946788,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,Unseen_OOD_ZH,zh,300,0.970325,0.07,0.799208176878311,0.8472222222222222,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,OOD_GPT62_ALL,ALL,600,0.9752444444444445,0.06,0.8716852010265184,0.8977056437976361,0.874
+ours_mdeberta,mDeBERTa-v3-base (Ours),Ours (Multilingual Supervised),en/id/zh,True,OOD_Claude55_ALL,ALL,600,0.9882555555555557,0.05,0.9213343041014955,0.9415951206895112,0.874
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,Overall_Seen,ALL,895,0.9913557422969188,0.043333333333333335,0.9468148324221536,0.9473529411764706,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,Overall_Unseen_OOD,ALL,900,0.9160055555555556,0.3933333333333333,0.7636959326019703,0.7372572260527566,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,Seen_EN,en,300,0.9906499999999999,0.02,0.9463848039215687,0.9506172839506173,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,Seen_ID,id,295,0.9851794871794871,0.1,0.927603621756371,0.9286541668257786,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,Seen_ZH,zh,300,0.9968,0.02,0.9661649895362097,0.9626847106821235,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,Unseen_OOD_EN,en,300,0.91555,0.44,0.7942602085294836,0.785872167986738,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,Unseen_OOD_ID,id,300,0.9054,0.46,0.7720574691471727,0.7515626595274019,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,Unseen_OOD_ZH,zh,300,0.94315,0.23,0.7242647058823529,0.6729699666295884,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,OOD_GPT62_ALL,ALL,600,0.9196333333333333,0.37,0.8115725838109444,0.7911945201293575,0.484
+ours_tfidf,Char-TFIDF + LogReg (Ours Baseline),Surface Stylometric,en/id/zh,True,OOD_Claude55_ALL,ALL,600,0.9123777777777777,0.3933333333333333,0.7940209805952005,0.7767546488146126,0.484
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,Overall_Seen,ALL,895,0.5995014005602242,0.8833333333333333,0.5417306707629288,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,Overall_Unseen_OOD,ALL,900,0.6745666666666668,0.9166666666666666,0.5797665369649805,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,Seen_EN,en,300,0.653,0.81,0.6061077611359658,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,Seen_ID,id,295,0.4008205128205128,0.99,0.40108278817956233,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,Seen_ZH,zh,300,0.72465,0.84,0.6106618748128182,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,Unseen_OOD_EN,en,300,0.5984499999999999,0.88,0.5669868912971464,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,Unseen_OOD_ID,id,300,0.66655,0.88,0.5173237753882916,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,Unseen_OOD_ZH,zh,300,0.777,0.75,0.6243666647254091,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,OOD_GPT62_ALL,ALL,600,0.5877222222222223,0.9333333333333333,0.5200845482817468,,-0.7910007172822957
+fast_detectgpt,"Fast-DetectGPT (Qwen2.5-1.5B, ICLR'24)",Zero-Shot Curvature,en/id/zh,True,OOD_Claude55_ALL,ALL,600,0.761411111111111,0.86,0.5871084065810233,,-0.7910007172822957
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,Overall_Seen,ALL,895,0.6654397759103641,0.7433333333333333,0.6315547125623604,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,Overall_Unseen_OOD,ALL,900,0.6238777777777778,0.8233333333333334,0.5949202214262456,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,Seen_EN,en,300,0.62605,0.71,0.6074474625971529,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,Seen_ID,id,295,0.6604102564102564,0.9,0.4853653808877689,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,Seen_ZH,zh,300,0.8272,0.59,0.700218023255814,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,Unseen_OOD_EN,en,300,0.5255,0.85,0.5707901296479299,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,Unseen_OOD_ID,id,300,0.75625,0.7,0.5039159746324798,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,Unseen_OOD_ZH,zh,300,0.73035,0.75,0.5896306676008407,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,OOD_GPT62_ALL,ALL,600,0.5542888888888888,0.8833333333333333,0.5435138081395349,,-2.3470792955160142
+log_likelihood,"Log-Likelihood (Qwen2.5-1.5B, Zero-Shot)",Zero-Shot Perplexity,en/id/zh,True,OOD_Claude55_ALL,ALL,600,0.6934666666666667,0.75,0.6120254553434277,,-2.3470792955160142
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,Overall_Seen,ALL,895,0.6800952380952381,0.8033333333333333,0.6163250768981707,0.5743371784031888,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,Overall_Unseen_OOD,ALL,900,0.653575,0.9,0.5931428571428572,0.5866014948250295,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,Seen_EN,en,300,0.6636249999999999,0.82,0.60602487135506,0.6247056514913658,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,Seen_ID,id,295,0.7517179487179487,0.69,0.6911618168287483,0.6417857142857142,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,Seen_ZH,zh,300,0.736275,0.77,0.4900040799673603,0.38858695652173914,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,Unseen_OOD_EN,en,300,0.6866749999999999,0.86,0.5898838004101162,0.6417732225483854,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,Unseen_OOD_ID,id,300,0.8107,0.62,0.7458279845956355,0.7209302325581395,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,Unseen_OOD_ZH,zh,300,0.566725,0.9,0.33504933504933504,0.28727201842127703,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,OOD_GPT62_ALL,ALL,600,0.6233111111111113,0.9166666666666666,0.5987114177748548,0.5949964837560828,0.007542458299403735
+xlmr_hc3_multi,XLM-R-HC3 (Multilingual Pretrained),Off-the-Shelf Multilingual,en/id/zh,True,OOD_Claude55_ALL,ALL,600,0.6838388888888889,0.9,0.6348285723019973,0.6477455716586151,0.007542458299403735
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,False,Overall_Seen,ALL,895,0.5025434173669469,0.8866666666666667,0.5178734219177326,0.31489797943952935,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,False,Overall_Unseen_OOD,ALL,900,0.43184722222222227,0.9366666666666666,0.48748801564882793,0.2627354121642482,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,True,Seen_EN,en,300,0.6508,0.89,0.5995995995995996,0.4155686966144483,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,False,Seen_ID,id,295,0.4334102564102564,0.93,0.40734490517518485,0.2589091474153113,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,False,Seen_ZH,zh,300,0.31847500000000006,0.96,0.4,0.25,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,True,Unseen_OOD_EN,en,300,0.508,0.93,0.4762038862292312,0.28601630927212324,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,False,Unseen_OOD_ID,id,300,0.41532499999999994,0.9,0.41070259330542275,0.25,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,False,Unseen_OOD_ZH,zh,300,0.28945,0.96,0.4,0.25,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,False,OOD_GPT62_ALL,ALL,600,0.4525111111111111,0.9266666666666666,0.46,0.3467858318353293,0.023305490866769106
+radar_vicuna,"RADAR-Vicuna-7B (NeurIPS'23, EN-trained)",Off-the-Shelf Adversarial (EN),en,False,OOD_Claude55_ALL,ALL,600,0.41118333333333335,0.9633333333333334,0.43347263002716896,0.34324030445813697,0.023305490866769106
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,False,Overall_Seen,ALL,895,0.48382913165266106,0.9566666666666667,0.4817683881064163,0.39714032025963686,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,False,Overall_Unseen_OOD,ALL,900,0.5170166666666667,0.9433333333333334,0.49272727272727274,0.4134201335910216,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,True,Seen_EN,en,300,0.524375,0.96,0.4923583002802182,0.5029331422685952,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,False,Seen_ID,id,295,0.4145641025641026,0.95,0.2531069670603658,0.25316455696202533,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,False,Seen_ZH,zh,300,0.4337500000000001,0.93,0.4478305473417416,0.3602379223294256,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,True,Unseen_OOD_EN,en,300,0.5751999999999999,0.99,0.5109717868338558,0.5541740876450636,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,False,Unseen_OOD_ID,id,300,0.529125,0.91,0.24433249370277077,0.25,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,False,Unseen_OOD_ZH,zh,300,0.47909999999999997,0.91,0.46357989836250707,0.3472222222222222,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,False,OOD_GPT62_ALL,ALL,600,0.4803333333333333,0.9566666666666667,0.4825053418803419,0.42856426772265316,0.025380712932383177
+hc3_roberta_en,"HC3-RoBERTa-EN (Hello-SimpleAI, EN)",Off-the-Shelf Specialist (EN),en,False,OOD_Claude55_ALL,ALL,600,0.5537,0.93,0.5124961259357086,0.5208703588068591,0.025380712932383177
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,False,Overall_Seen,ALL,895,0.47757142857142854,0.95,0.4929266597149809,0.480643879173291,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,False,Overall_Unseen_OOD,ALL,900,0.5134805555555555,0.9033333333333333,0.5067580552174749,0.5078870426297362,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,False,Seen_EN,en,300,0.356225,0.97,0.4,0.4,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,False,Seen_ID,id,295,0.5042820512820513,0.81,0.48695652173913045,0.4465418215720353,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,True,Seen_ZH,zh,300,0.4820249999999999,0.92,0.5146650200679221,0.4166083274994166,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,False,Unseen_OOD_EN,en,300,0.44947499999999996,0.93,0.4,0.4,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,False,Unseen_OOD_ID,id,300,0.516575,0.89,0.48112301053477524,0.4611720344939145,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,True,Unseen_OOD_ZH,zh,300,0.558375,0.92,0.5714903487046428,0.5016835016835017,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,False,OOD_GPT62_ALL,ALL,600,0.5284888888888889,0.8833333333333333,0.455030303030303,0.5178630336283485,0.0025660251435328974
+hc3_roberta_zh,"HC3-RoBERTa-ZH (Hello-SimpleAI, ZH)",Off-the-Shelf Specialist (ZH),zh,False,OOD_Claude55_ALL,ALL,600,0.4984722222222222,0.94,0.45617692377413216,0.4907206387001891,0.0025660251435328974

@@ -1,0 +1,360 @@
+﻿id,topic_idx,section,language,gen_family,generator,label,label_id,topic,logit_human,logit_ai,prob_ai_calibrated,pred_ai_val_thr,prob_ai_tfidf_baseline
+en_human_0003,0003,Society and social sciences,en,human,human,human,0,Homicide,2.3125,-1.8828125,0.00039115516,0,0.29266663704020196
+en_human_0010,0010,Society and social sciences,en,human,human,human,0,Tamil language,0.2421875,-1.3671875,0.046983723,0,0.37605552419652916
+en_human_0025,0025,Geography,en,human,human,human,0,Papua New Guinea,2.421875,-2.03125,0.00024155501,0,0.23125594036860017
+en_human_0031,0031,Technology,en,human,human,human,0,Coordinated Universal Time,0.96484375,-1.8671875,0.0049845,0,0.47992963220697543
+en_human_0033,0033,History,en,human,human,human,0,Silk Road,-1.3203125,-0.2890625,0.8730976,0,0.3297288640840251
+en_human_0034,0034,Everyday life,en,human,human,human,0,National Hockey League,2.328125,-1.8359375,0.00041468715,0,0.285618310642133
+en_human_0035,0035,Philosophy and religion,en,human,human,human,0,Skepticism,2.359375,-2.078125,0.00024871598,0,0.24113731214690165
+en_human_0051,0051,Biology and health sciences,en,human,human,human,0,Hippopotamus,2.375,-2.140625,0.00021491377,0,0.2515514791367481
+en_human_0068,0068,Technology,en,human,human,human,0,DNA profiling,2.390625,-1.9453125,0.00030072615,0,0.4566451109375154
+en_human_0078,0078,Mathematics,en,human,human,human,0,Coordinate system,2.234375,-1.984375,0.00037438676,0,0.2540571561469842
+en_human_0079,0079,History,en,human,human,human,0,Normans,1.3515625,-1.796875,0.0027643994,0,0.4222222972581765
+en_human_0083,0083,Technology,en,human,human,human,0,Transport,2.28125,-2.046875,0.000305151,0,0.47517038884207763
+en_human_0090,0090,Biology and health sciences,en,human,human,human,0,Lungfish,2.40625,-2.078125,0.0002278453,0,0.43885980544912206
+en_human_0093,0093,Arts,en,human,human,human,0,Seven Samurai,1.5703125,-1.8671875,0.0016118422,0,0.3629110185799404
+en_human_0100,0100,Technology,en,human,human,human,0,Ambulance,2.171875,-1.7734375,0.00062416715,0,0.3088750651315803
+en_human_0133,0133,Technology,en,human,human,human,0,Motorcycle,2.25,-2.15625,0.00026368094,0,0.33594503110476365
+en_human_0139,0139,Philosophy and religion,en,human,human,human,0,Cult,2.375,-2.09375,0.0002346002,0,0.35066066986068695
+en_human_0144,0144,Society and social sciences,en,human,human,human,0,Motivation,2.453125,-2.03125,0.0002278453,0,0.4831865711062245
+en_human_0150,0150,Everyday life,en,human,human,human,0,Divorce,2.359375,-1.9765625,0.00030072647,0,0.3365328999806415
+en_human_0152,0152,Biology and health sciences,en,human,human,human,0,Malnutrition,2.46875,-1.96875,0.00024871598,0,0.40315672736986247
+en_human_0155,0155,Mathematics,en,human,human,human,0,Geometry,2.421875,-2.0625,0.0002278455,0,0.3824465157880488
+en_human_0160,0160,Society and social sciences,en,human,human,human,0,Personality,2.3125,-2.015625,0.000305151,0,0.510511863562786
+en_human_0165,0165,History,en,human,human,human,0,Indus Valley Civilisation,2.390625,-2.0625,0.00024155501,0,0.29976206019156376
+en_human_0168,0168,Technology,en,human,human,human,0,Domestication,-1.359375,-0.53125,0.8247328,0,0.4603543209207363
+en_human_0171,0171,Physical sciences,en,human,human,human,0,Catalysis,2.1875,-1.921875,0.0004593236,0,0.3224326399871573
+en_human_0178,0178,Physical sciences,en,human,human,human,0,Terrestrial planet,2.25,-1.8828125,0.0004396341,0,0.3233306672712676
+en_human_0179,0179,Everyday life,en,human,human,human,0,Cheese,1.0390625,-1.8984375,0.0040958715,0,0.30110187961622664
+en_human_0182,0182,Geography,en,human,human,human,0,Cerrado,2.296875,-1.8046875,0.00046608102,0,0.2964809116226936
+en_human_0188,0188,Philosophy and religion,en,human,human,human,0,Reality,2.28125,-2.296875,0.0001912104,0,0.4606943670960023
+en_human_0189,0189,History,en,human,human,human,0,Papal States,2.1875,-2.0625,0.00035314067,0,0.32675544326260353
+en_human_0191,0191,Physical sciences,en,human,human,human,0,Physics,2.1875,-1.8984375,0.00047989492,0,0.41338536348322497
+en_human_0205,0205,Philosophy and religion,en,human,human,human,0,Naturalism (philosophy),2.34375,-1.875,0.00037438676,0,0.4039489317969563
+en_human_0210,0210,Physical sciences,en,human,human,human,0,Sedimentary rock,2.21875,-1.8359375,0.00050876284,0,0.31974875728175445
+en_human_0212,0212,Arts,en,human,human,human,0,Performing arts,2.4375,-2.125,0.00019687919,0,0.5383258436372548
+en_human_0258,0258,Everyday life,en,human,human,human,0,Basketball,2.078125,-2.0625,0.00043326002,0,0.2386846877671277
+en_human_0261,0261,Biology and health sciences,en,human,human,human,0,Adrenaline,1.3671875,-1.8671875,0.0023549385,0,0.39696011700598205
+en_human_0268,0268,Mathematics,en,human,human,human,0,Student's t-test,2.1875,-1.84375,0.00053154695,0,0.2919650862265391
+en_human_0277,0277,Biology and health sciences,en,human,human,human,0,Taxonomy (biology),2.234375,-2.015625,0.00035314084,0,0.403461326283754
+en_human_0283,0283,Arts,en,human,human,human,0,Art Nouveau,2.078125,-2.125,0.000385484,0,0.43924701477871925
+en_human_0285,0285,Philosophy and religion,en,human,human,human,0,Cain and Abel,2.1875,-2.015625,0.0003854838,0,0.278094399434035
+en_gemini_0003,0003,Society and social sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Homicide,-2.5,0.51171875,0.996433,1,0.6220256863276923
+en_gemini_0010,0010,Society and social sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Tamil language,-2.46875,0.6875,0.99727565,1,0.6506246370692728
+en_gemini_0025,0025,Geography,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Papua New Guinea,-2.46875,0.66796875,0.9971745,1,0.7151166344132482
+en_gemini_0031,0031,Technology,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Coordinated Universal Time,-2.484375,0.7265625,0.99753976,1,0.5729469748102901
+en_gemini_0033,0033,History,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Silk Road,-2.421875,0.6015625,0.9965101,1,0.7511768827138603
+en_gemini_0034,0034,Everyday life,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,National Hockey League,-2.4375,0.67578125,0.9970483,1,0.7143117379858738
+en_gemini_0035,0035,Philosophy and religion,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Skepticism,-2.484375,0.74609375,0.9976279,1,0.7815292058608817
+en_gemini_0051,0051,Biology and health sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Hippopotamus,-2.59375,0.6796875,0.99781066,1,0.5050195325195627
+en_gemini_0068,0068,Technology,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,DNA profiling,-2.5625,0.6875,0.99771273,1,0.6381418431928512
+en_gemini_0078,0078,Mathematics,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Coordinate system,-2.375,0.69140625,0.9967788,1,0.6995897572121526
+en_gemini_0079,0079,History,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Normans,-2.46875,0.66796875,0.9971745,1,0.736748479694586
+en_gemini_0083,0083,Technology,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Transport,-2.390625,0.72265625,0.9970483,1,0.8691161579209593
+en_gemini_0090,0090,Biology and health sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Lungfish,-2.546875,0.67578125,0.997593,1,0.6018502117726651
+en_gemini_0093,0093,Arts,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Seven Samurai,-2.484375,0.65625,0.997195,1,0.5783901862664369
+en_gemini_0100,0100,Technology,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Ambulance,-2.5,0.703125,0.9975037,1,0.7220922458455744
+en_gemini_0133,0133,Technology,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Motorcycle,-2.40625,0.59765625,0.99638075,1,0.5961568914870919
+en_gemini_0139,0139,Philosophy and religion,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Cult,-2.578125,0.7890625,0.9981621,1,0.6698029821214964
+en_gemini_0144,0144,Society and social sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Motivation,-2.5,0.78515625,0.997858,1,0.699936991875561
+en_gemini_0150,0150,Everyday life,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Divorce,-2.625,0.6796875,0.9979347,1,0.7356578478711218
+en_gemini_0152,0152,Biology and health sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Malnutrition,-2.4375,0.6953125,0.9971539,1,0.7970056661303679
+en_gemini_0155,0155,Mathematics,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Geometry,-2.40625,0.6953125,0.9969831,1,0.8092360394462405
+en_gemini_0160,0160,Society and social sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Personality,-2.375,0.68359375,0.9967315,1,0.8596734984310146
+en_gemini_0165,0165,History,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Indus Valley Civilisation,-2.5,0.70703125,0.9975218,1,0.6252761528805544
+en_gemini_0168,0168,Technology,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Domestication,-2.453125,0.6875,0.997195,1,0.7490920254287065
+en_gemini_0171,0171,Physical sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Catalysis,-2.53125,0.6328125,0.997315,1,0.5562872947706045
+en_gemini_0178,0178,Physical sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Terrestrial planet,-2.609375,0.68359375,0.997889,1,0.6351914070049082
+en_gemini_0179,0179,Everyday life,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Cheese,-2.65625,0.74609375,0.99827886,1,0.5394302054019556
+en_gemini_0182,0182,Geography,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Cerrado,-2.421875,0.66796875,0.9969164,1,0.7658375014720628
+en_gemini_0188,0188,Philosophy and religion,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Reality,-2.375,0.73046875,0.9970049,1,0.7520235318487051
+en_gemini_0189,0189,History,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Papal States,-2.46875,0.65234375,0.99709094,1,0.6098395645884481
+en_gemini_0191,0191,Physical sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Physics,-2.484375,0.7421875,0.99761045,1,0.6975969316769046
+en_gemini_0205,0205,Philosophy and religion,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Naturalism (philosophy),-2.546875,0.765625,0.9979645,1,0.7008080981040217
+en_gemini_0210,0210,Physical sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Sedimentary rock,-2.609375,0.73046875,0.99806577,1,0.6367274878103067
+en_gemini_0212,0212,Arts,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Performing arts,-2.40625,0.6640625,0.9968021,1,0.8068578751718699
+en_gemini_0258,0258,Everyday life,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Basketball,-2.59375,0.7109375,0.9979347,1,0.5076852933526874
+en_gemini_0261,0261,Biology and health sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Adrenaline,-2.390625,0.625,0.99645895,1,0.6889862827761437
+en_gemini_0268,0268,Mathematics,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Student's t-test,-2.265625,0.2890625,0.99165523,1,0.4724518382695862
+en_gemini_0277,0277,Biology and health sciences,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Taxonomy (biology),-2.46875,0.69140625,0.9972953,1,0.7052305136347081
+en_gemini_0283,0283,Arts,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Art Nouveau,-2.515625,0.76171875,0.9978265,1,0.6173978643750425
+en_gemini_0285,0285,Philosophy and religion,en,gemini,gemini:gemini-3.5-flash-lite,ai,1,Cain and Abel,-2.4375,0.453125,0.99553055,1,0.4406393767568496
+en_qwen_0003,0003,Society and social sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Homicide,-2.34375,0.43164062,0.9944616,1,0.6388059414979057
+en_qwen_0010,0010,Society and social sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Tamil language,-2.59375,0.7421875,0.99805164,1,0.6133669623259264
+en_qwen_0025,0025,Geography,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Papua New Guinea,-2.46875,0.6953125,0.997315,1,0.7523061273699494
+en_qwen_0031,0031,Technology,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Coordinated Universal Time,-2.4375,0.69140625,0.997133,1,0.6736293725679181
+en_qwen_0033,0033,History,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Silk Road,-2.421875,0.63671875,0.9967315,1,0.756551574242242
+en_qwen_0034,0034,Everyday life,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,National Hockey League,-1.3515625,-0.21289062,0.8937402,1,0.5129050079319829
+en_qwen_0035,0035,Philosophy and religion,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Skepticism,-2.578125,0.7265625,0.9979347,1,0.6128437534002409
+en_qwen_0051,0051,Biology and health sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Hippopotamus,-2.578125,0.6875,0.9977785,1,0.6253182649118342
+en_qwen_0068,0068,Technology,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,DNA profiling,-2.5,0.6796875,0.99739206,1,0.6901841305679793
+en_qwen_0078,0078,Mathematics,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Coordinate system,-2.34375,0.640625,0.99624664,1,0.6469123884582486
+en_qwen_0079,0079,History,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Normans,-2.609375,0.74609375,0.99812144,1,0.6170097798660789
+en_qwen_0083,0083,Technology,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Transport,-2.40625,0.73046875,0.9971745,1,0.7981200658355674
+en_qwen_0090,0090,Biology and health sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Lungfish,-2.453125,0.63671875,0.9969164,1,0.6604221939322725
+en_qwen_0100,0100,Technology,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Ambulance,-2.4375,0.6640625,0.9969831,1,0.7724301096627552
+en_qwen_0133,0133,Technology,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Motorcycle,-2.59375,0.71484375,0.99794966,1,0.5874306100028939
+en_qwen_0139,0139,Philosophy and religion,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Cult,-2.625,0.765625,0.9982407,1,0.6628381610538665
+en_qwen_0144,0144,Society and social sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Motivation,-2.546875,0.76171875,0.99794966,1,0.7094338482289976
+en_qwen_0150,0150,Everyday life,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Divorce,-2.609375,0.6796875,0.99787354,1,0.6211520509069001
+en_qwen_0152,0152,Biology and health sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Malnutrition,-2.421875,0.69921875,0.99709094,1,0.7460944092974545
+en_qwen_0155,0155,Mathematics,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Geometry,-2.296875,0.6484375,0.9959632,1,0.777774759084789
+en_qwen_0160,0160,Society and social sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Personality,-2.46875,0.73046875,0.9974854,1,0.7500390193997893
+en_qwen_0165,0165,History,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Indus Valley Civilisation,-2.546875,0.69921875,0.997696,1,0.7070303441346327
+en_qwen_0168,0168,Technology,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Domestication,-2.484375,0.69140625,0.9973731,1,0.7435399457422336
+en_qwen_0171,0171,Physical sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Catalysis,-2.484375,0.65234375,0.9971745,1,0.8310605870038043
+en_qwen_0178,0178,Physical sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Terrestrial planet,-2.46875,0.46484375,0.9958742,1,0.5532115039354706
+en_qwen_0179,0179,Everyday life,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Cheese,-2.5,0.6796875,0.99739206,1,0.755829065130879
+en_qwen_0188,0188,Philosophy and religion,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Reality,-2.46875,0.7734375,0.9976792,1,0.7163523476616194
+en_qwen_0189,0189,History,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Papal States,-2.5625,0.66015625,0.997593,1,0.6276999220968695
+en_qwen_0191,0191,Physical sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Physics,-2.296875,0.625,0.9957832,1,0.8055328708886884
+en_qwen_0205,0205,Philosophy and religion,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Naturalism (philosophy),-2.5,0.73828125,0.9976622,1,0.7252292897521574
+en_qwen_0210,0210,Physical sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Sedimentary rock,-2.515625,0.7265625,0.9976792,1,0.7556304659652502
+en_qwen_0212,0212,Arts,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Performing arts,-2.390625,0.65234375,0.9966349,1,0.8192401176347335
+en_qwen_0258,0258,Everyday life,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Basketball,-2.484375,0.6875,0.9973539,1,0.7511467057086384
+en_qwen_0261,0261,Biology and health sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Adrenaline,-2.390625,0.66015625,0.99668354,1,0.6042203065108295
+en_qwen_0268,0268,Mathematics,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Student's t-test,-2.234375,0.30273438,0.9913788,1,0.5437329689481918
+en_qwen_0277,0277,Biology and health sciences,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Taxonomy (biology),-2.375,0.6640625,0.9966102,1,0.7841534092102708
+en_qwen_0283,0283,Arts,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Art Nouveau,-2.5,0.69921875,0.9974854,1,0.7954913761101429
+en_qwen_0285,0285,Philosophy and religion,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Cain and Abel,-2.5625,0.59375,0.99727565,1,0.5063149927105054
+en_qwen_0093,0093,Arts,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Seven Samurai,-2.5625,0.6640625,0.99761045,1,0.5986218714806426
+en_qwen_0182,0182,Geography,en,qwen,qwen:qwen/qwen3.8-27b,ai,1,Cerrado,-2.453125,0.640625,0.9969388,1,0.7820620538575891
+id_human_0003,0003,Society and social sciences,id,human,human,human,0,Rajapati,2.3125,-1.8203125,0.0004396341,0,0.2694205071974311
+id_human_0010,0010,Society and social sciences,id,human,human,human,0,Bahasa Tamil,2.15625,-1.890625,0.00051624695,0,0.27742568392360245
+id_human_0025,0025,Geography,id,human,human,human,0,Papua Nugini,2.328125,-1.953125,0.0003331003,0,0.2641705540844852
+id_human_0031,0031,Technology,id,human,human,human,0,Waktu Universal Terkoordinasi,2.296875,-2.015625,0.00031419672,0,0.25116569504009284
+id_human_0033,0033,History,id,human,human,human,0,Jalur Sutra,2.140625,-1.9375,0.00048695484,0,0.3757361149820575
+id_human_0034,0034,Everyday life,id,human,human,human,0,National Hockey League,1.7265625,-1.59375,0.0020060055,0,0.45612035858135547
+id_human_0035,0035,Philosophy and religion,id,human,human,human,0,Skeptisisme,2.359375,-1.8828125,0.0003583365,0,0.27065374103054596
+id_human_0051,0051,Biology and health sciences,id,human,human,human,0,Kuda nil,2.21875,-2.171875,0.0002714979,0,0.2744911237720478
+id_human_0068,0068,Technology,id,human,human,human,0,Pembuatan profil DNA,2.546875,-2.09375,0.00017012074,0,0.3350039496664652
+id_human_0078,0078,Mathematics,id,human,human,human,0,Sistem koordinat,2.203125,-2.21875,0.0002560892,0,0.3631097145127477
+id_human_0079,0079,History,id,human,human,human,0,Orang Norman,0.7109375,-1.671875,0.011472058,0,0.4238926470815413
+id_human_0083,0083,Technology,id,human,human,human,0,Transportasi,2.28125,-1.75,0.00053154695,0,0.26340072312889184
+id_human_0090,0090,Biology and health sciences,id,human,human,human,0,Dipnoi,2.09375,-2.015625,0.00045932384,0,0.462824454981451
+id_human_0093,0093,Arts,id,human,human,human,0,Seven Samurai,2.265625,-2.03125,0.00032351047,0,0.32394981361933056
+id_human_0100,0100,Technology,id,human,human,human,0,Ambulans,2.1875,-1.9140625,0.00046608102,0,0.2954199514812317
+id_human_0133,0133,Technology,id,human,human,human,0,Sepeda motor,1.125,-1.734375,0.0047371876,0,0.4081521215024803
+id_human_0139,0139,Philosophy and religion,id,human,human,human,0,Kultus,2.265625,-2.140625,0.00026368094,0,0.41932533126833577
+id_human_0144,0144,Society and social sciences,id,human,human,human,0,Motivasi,2.390625,-1.9609375,0.00029206814,0,0.3212836198039883
+id_human_0150,0150,Everyday life,id,human,human,human,0,Perceraian,2.171875,-1.8984375,0.0004941183,0,0.3079277846460217
+id_human_0152,0152,Biology and health sciences,id,human,human,human,0,Malagizi,2.375,-1.9609375,0.00030072615,0,0.3127101077721938
+id_human_0155,0155,Mathematics,id,human,human,human,0,Geometri,1.7890625,-2.4375,0.00036895825,0,0.5129715835404911
+id_human_0160,0160,Society and social sciences,id,human,human,human,0,Kepribadian,2.234375,-1.75,0.00058022054,0,0.3040136687909715
+id_human_0165,0165,History,id,human,human,human,0,Peradaban Lembah Indus,2.265625,-1.8125,0.00048695484,0,0.45163211797763014
+id_human_0168,0168,Technology,id,human,human,human,0,Domestikasi,2.265625,-1.8984375,0.00041468715,0,0.3405135883589203
+id_human_0171,0171,Physical sciences,id,human,human,human,0,Katalisis,2.3125,-1.8828125,0.00039115516,0,0.3989675667822076
+id_human_0178,0178,Physical sciences,id,human,human,human,0,Planet kebumian,2.234375,-2.078125,0.00031419672,0,0.36037794456919436
+id_human_0179,0179,Everyday life,id,human,human,human,0,Keju,2.3125,-2.046875,0.0002878329,0,0.2624514853559958
+id_human_0182,0182,Geography,id,human,human,human,0,Cerrado,2.375,-1.890625,0.00034297415,0,0.38160692201637053
+id_human_0188,0188,Philosophy and religion,id,human,human,human,0,Kenyataan,2.265625,-1.9140625,0.0004027495,0,0.3767262532930089
+id_human_0189,0189,History,id,human,human,human,0,Negara Gereja,2.328125,-1.90625,0.0003636086,0,0.2829498940336
+id_human_0191,0191,Physical sciences,id,human,human,human,0,Fisika,2.359375,-2.125,0.0002278455,0,0.3503513861281215
+id_human_0205,0205,Philosophy and religion,id,human,human,human,0,Naturalisme (filsafat),2.390625,-1.765625,0.00042078795,0,0.2976107278230236
+id_human_0210,0210,Physical sciences,id,human,human,human,0,Batuan sedimen,2.328125,-1.8515625,0.0004027495,0,0.4385635639456997
+id_human_0212,0212,Arts,id,human,human,human,0,Seni pertunjukan,2.1875,-1.84375,0.00053154695,0,0.3814209089949133
+id_human_0258,0258,Everyday life,id,human,human,human,0,Bola basket,2.421875,-1.9296875,0.00029206814,0,0.29599059507046055
+id_human_0261,0261,Biology and health sciences,id,human,human,human,0,Adrenalin,1.71875,-1.9609375,0.0010253453,0,0.2959754127155658
+id_human_0268,0268,Mathematics,id,human,human,human,0,Uji t Student,2.171875,-1.7890625,0.00060620287,0,0.3325997241515205
+id_human_0277,0277,Biology and health sciences,id,human,human,human,0,Taksonomi (biologi),2.28125,-1.8515625,0.0004396341,0,0.2794571441557478
+id_human_0283,0283,Arts,id,human,human,human,0,Art Nouveau,2.40625,-1.984375,0.00027149764,0,0.3737457999236736
+id_human_0285,0285,Philosophy and religion,id,human,human,human,0,Kain dan Habel,2.234375,-2.09375,0.000305151,0,0.29474008817414943
+id_gemini_0003,0003,Society and social sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Rajapati,-2.609375,0.703125,0.9979645,1,0.6723053447410301
+id_gemini_0010,0010,Society and social sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Bahasa Tamil,-2.578125,0.765625,0.9980799,1,0.5419067797401597
+id_gemini_0025,0025,Geography,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Papua Nugini,-2.578125,0.765625,0.9980799,1,0.576722084612747
+id_gemini_0031,0031,Technology,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Waktu Universal Terkoordinasi,-2.625,0.66796875,0.997889,1,0.7102853243733278
+id_gemini_0033,0033,History,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Jalur Sutra,-2.453125,0.60546875,0.9967315,1,0.7028380802971801
+id_gemini_0034,0034,Everyday life,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,National Hockey League,-2.53125,0.734375,0.9977785,1,0.6144316566961013
+id_gemini_0035,0035,Philosophy and religion,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Skeptisisme,-2.5625,0.7421875,0.9979347,1,0.7132082540388754
+id_gemini_0051,0051,Biology and health sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Kuda nil,-2.65625,0.69921875,0.99812144,1,0.5583194140729653
+id_gemini_0068,0068,Technology,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Pembuatan profil DNA,-2.59375,0.6796875,0.99781066,1,0.6149588591886321
+id_gemini_0078,0078,Mathematics,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Sistem koordinat,-2.515625,0.5234375,0.9966102,1,0.446402541804133
+id_gemini_0079,0079,History,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Orang Norman,-2.5625,0.66796875,0.9976279,1,0.6290171703952322
+id_gemini_0083,0083,Technology,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Transportasi,-2.4375,0.7109375,0.9972356,1,0.7583641081469087
+id_gemini_0090,0090,Biology and health sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Dipnoi,-2.640625,0.64453125,0.997858,1,0.4571649994475503
+id_gemini_0093,0093,Arts,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Seven Samurai,-2.5,0.625,0.99711204,1,0.5433336634773925
+id_gemini_0100,0100,Technology,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Ambulans,-2.640625,0.75,0.9982407,1,0.5825812241462446
+id_gemini_0133,0133,Technology,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Sepeda motor,-2.546875,0.68359375,0.9976279,1,0.5875261177426194
+id_gemini_0139,0139,Philosophy and religion,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Kultus,-2.65625,0.77734375,0.99837637,1,0.6320431193068989
+id_gemini_0144,0144,Society and social sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Motivasi,-2.546875,0.734375,0.9978423,1,0.6866220425453945
+id_gemini_0150,0150,Everyday life,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Perceraian,-2.5625,0.76171875,0.99800855,1,0.6568081403566951
+id_gemini_0152,0152,Biology and health sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Malagizi,-2.546875,0.7265625,0.99781066,1,0.7901746877155943
+id_gemini_0155,0155,Mathematics,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Geometri,-2.421875,0.65234375,0.99682534,1,0.7707873654926198
+id_gemini_0160,0160,Society and social sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Kepribadian,-2.625,0.734375,0.998135,1,0.7205922042891482
+id_gemini_0165,0165,History,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Peradaban Lembah Indus,-2.578125,0.71484375,0.997889,1,0.618925739261258
+id_gemini_0168,0168,Technology,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Domestikasi,-2.421875,0.6328125,0.99670756,1,0.6687512719246241
+id_gemini_0171,0171,Physical sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Katalisis,-2.59375,0.69921875,0.997889,1,0.5949025580443613
+id_gemini_0178,0178,Physical sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Planet kebumian,-2.46875,0.50390625,0.9961637,1,0.49327312987193417
+id_gemini_0179,0179,Everyday life,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Keju,-2.515625,0.6640625,0.99739206,1,0.5268564937979576
+id_gemini_0182,0182,Geography,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Cerrado,-2.515625,0.65625,0.9973539,1,0.6628541387938574
+id_gemini_0189,0189,History,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Negara Gereja,-2.5625,0.578125,0.997195,1,0.6733421171458004
+id_gemini_0191,0191,Physical sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Fisika,-2.34375,0.66796875,0.996433,1,0.790868281360847
+id_gemini_0205,0205,Philosophy and religion,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Naturalisme (filsafat),-2.5625,0.75390625,0.99797934,1,0.6676473240518161
+id_gemini_0210,0210,Physical sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Batuan sedimen,-2.65625,0.6640625,0.99799407,1,0.6282401429167913
+id_gemini_0212,0212,Arts,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Seni pertunjukan,-2.5,0.71875,0.99757546,1,0.7323967993477787
+id_gemini_0258,0258,Everyday life,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Bola basket,-2.609375,0.69140625,0.9979195,1,0.7177721885479508
+id_gemini_0261,0261,Biology and health sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Adrenalin,-2.453125,0.6875,0.997195,1,0.6231473160094501
+id_gemini_0268,0268,Mathematics,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Uji t Student,-1.75,-0.103515625,0.9560279,1,0.4143644279634162
+id_gemini_0277,0277,Biology and health sciences,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Taksonomi (biologi),-2.5,0.6875,0.9974298,1,0.6465749323603128
+id_gemini_0283,0283,Arts,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Art Nouveau,-2.59375,0.7265625,0.99799407,1,0.6493776188836411
+id_gemini_0285,0285,Philosophy and religion,id,gemini,gemini:gemini-3.5-flash-lite,ai,1,Kain dan Habel,-2.421875,0.33789062,0.9942983,1,0.42878433471021943
+id_qwen_0003,0003,Society and social sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Rajapati,-2.640625,0.62890625,0.9977946,1,0.6492209963866514
+id_qwen_0010,0010,Society and social sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Bahasa Tamil,-2.515625,0.62890625,0.9972154,1,0.7243589854670207
+id_qwen_0025,0025,Geography,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Papua Nugini,-2.515625,0.6953125,0.99753976,1,0.5874954108699322
+id_qwen_0031,0031,Technology,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Waktu Universal Terkoordinasi,-2.59375,0.65234375,0.997696,1,0.6723209209386553
+id_qwen_0033,0033,History,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Jalur Sutra,-2.546875,0.68359375,0.9976279,1,0.6996031954613139
+id_qwen_0034,0034,Everyday life,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,National Hockey League,-2.515625,0.70703125,0.997593,1,0.6726096837700605
+id_qwen_0035,0035,Philosophy and religion,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Skeptisisme,-2.546875,0.72265625,0.9977946,1,0.7690170184311544
+id_qwen_0051,0051,Biology and health sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Kuda nil,-2.53125,0.66796875,0.9974854,1,0.7580459256644965
+id_qwen_0068,0068,Technology,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Pembuatan profil DNA,-2.53125,0.6640625,0.99746704,1,0.7527365370830202
+id_qwen_0078,0078,Mathematics,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Sistem koordinat,-2.421875,0.66796875,0.9969164,1,0.6845153820853179
+id_qwen_0079,0079,History,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Orang Norman,-2.609375,0.65234375,0.9977622,1,0.6670196905687985
+id_qwen_0083,0083,Technology,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Transportasi,-2.40625,0.64453125,0.99668354,1,0.8834283280516282
+id_qwen_0090,0090,Biology and health sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Dipnoi,-2.578125,0.73046875,0.99794966,1,0.6344002910331176
+id_qwen_0093,0093,Arts,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Seven Samurai,-2.484375,0.625,0.99702674,1,0.7629152788059914
+id_qwen_0100,0100,Technology,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Ambulans,-2.515625,0.6953125,0.99753976,1,0.7236382833483349
+id_qwen_0133,0133,Technology,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Sepeda motor,-2.390625,0.6328125,0.9965101,1,0.7834594862615851
+id_qwen_0139,0139,Philosophy and religion,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Kultus,-2.5,0.734375,0.9976451,1,0.7605344039908178
+id_qwen_0144,0144,Society and social sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Motivasi,-2.453125,0.6796875,0.9971539,1,0.8158554061977091
+id_qwen_0150,0150,Everyday life,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Perceraian,-2.5,0.69140625,0.9974485,1,0.613262417300264
+id_qwen_0152,0152,Biology and health sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Malagizi,-2.421875,0.63671875,0.9967315,1,0.8193455124009118
+id_qwen_0155,0155,Mathematics,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Geometri,-2.375,0.66796875,0.9966349,1,0.8156778139414431
+id_qwen_0160,0160,Society and social sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Kepribadian,-2.3125,0.66015625,0.9961637,1,0.7872518233014096
+id_qwen_0165,0165,History,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Peradaban Lembah Indus,-2.625,0.6640625,0.99787354,1,0.6196463874565334
+id_qwen_0168,0168,Technology,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Domestikasi,-2.375,0.61328125,0.9962739,1,0.8394519156804991
+id_qwen_0171,0171,Physical sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Katalisis,-2.640625,0.66796875,0.99794966,1,0.6404466036329565
+id_qwen_0178,0178,Physical sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Planet kebumian,-2.578125,0.6796875,0.9977458,1,0.6163219379289885
+id_qwen_0179,0179,Everyday life,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Keju,-2.59375,0.6875,0.9978423,1,0.6434683316563312
+id_qwen_0182,0182,Geography,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Cerrado,-2.46875,0.625,0.9969388,1,0.7839373951896793
+id_qwen_0188,0188,Philosophy and religion,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Kenyataan,-2.4375,0.69140625,0.997133,1,0.770324179227306
+id_qwen_0189,0189,History,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Negara Gereja,-2.5,0.6484375,0.9972356,1,0.7787579411406274
+id_qwen_0191,0191,Physical sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Fisika,-2.34375,0.64453125,0.9962739,1,0.7791650259967694
+id_qwen_0205,0205,Philosophy and religion,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Naturalisme (filsafat),-2.609375,0.71484375,0.99800855,1,0.724658747506942
+id_qwen_0210,0210,Physical sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Batuan sedimen,-2.5625,0.6484375,0.99753976,1,0.659900246266763
+id_qwen_0212,0212,Arts,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Seni pertunjukan,-2.421875,0.67578125,0.99696106,1,0.7329708576018772
+id_qwen_0258,0258,Everyday life,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Bola basket,-2.609375,0.69140625,0.9979195,1,0.6787673451119786
+id_qwen_0261,0261,Biology and health sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Adrenalin,-2.5,0.671875,0.9973539,1,0.6617651020043439
+id_qwen_0268,0268,Mathematics,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Uji t Student,-2.5,0.48242188,0.9962329,1,0.45433442141219915
+id_qwen_0277,0277,Biology and health sciences,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Taksonomi (biologi),-2.40625,0.66796875,0.99682534,1,0.7227845572682796
+id_qwen_0283,0283,Arts,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Art Nouveau,-2.578125,0.70703125,0.997858,1,0.7356149648006991
+id_qwen_0285,0285,Philosophy and religion,id,qwen,qwen:qwen/qwen3.8-27b,ai,1,Kain dan Habel,-2.625,0.63671875,0.9977622,1,0.5491985826745222
+zh_human_0003,0003,Society and social sciences,zh,human,human,human,0,殺人,2.1875,-1.890625,0.00048695464,0,0.3444122941399461
+zh_human_0010,0010,Society and social sciences,zh,human,human,human,0,泰米爾語,2.375,-2.015625,0.00027149764,0,0.2516240729122881
+zh_human_0025,0025,Geography,zh,human,human,human,0,巴布亞新幾內亞,1.9609375,-2.3125,0.0003380012,0,0.26572412625775454
+zh_human_0031,0031,Technology,zh,human,human,human,0,協調世界時,2.28125,-2.03125,0.00031419672,0,0.2693394419060734
+zh_human_0033,0033,History,zh,human,human,human,0,絲綢之路,2.328125,-2.0625,0.00027149764,0,0.22036152285080354
+zh_human_0034,0034,Everyday life,zh,human,human,human,0,國家冰球聯盟,2.390625,-2.078125,0.0002346002,0,0.23063199179458113
+zh_human_0035,0035,Philosophy and religion,zh,human,human,human,0,懷疑論,2.21875,-1.953125,0.00040867468,0,0.3090757719642635
+zh_human_0051,0051,Biology and health sciences,zh,human,human,human,0,河馬,1.8515625,-2.03125,0.0007015045,0,0.29142083341997
+zh_human_0068,0068,Technology,zh,human,human,human,0,遺傳指紋分析,1.265625,-1.921875,0.002570149,0,0.23415445857927583
+zh_human_0078,0078,Mathematics,zh,human,human,human,0,坐標系,2.375,-2.015625,0.00027149764,0,0.24781956308217554
+zh_human_0079,0079,History,zh,human,human,human,0,諾曼人,-1.15625,-0.90234375,0.6165315,0,0.32532595822571986
+zh_human_0083,0083,Technology,zh,human,human,human,0,運輸,1.8984375,-2.03125,0.0006426634,0,0.5262719181279755
+zh_human_0090,0090,Biology and health sciences,zh,human,human,human,0,肺魚,2.328125,-2.109375,0.00024871598,0,0.2174449987576747
+zh_human_0093,0093,Arts,zh,human,human,human,0,七武士,0.02319336,-1.2734375,0.081290476,0,0.4469360899255514
+zh_human_0100,0100,Technology,zh,human,human,human,0,救護車,2.1875,-2.09375,0.0003331003,0,0.29965343127435634
+zh_human_0133,0133,Technology,zh,human,human,human,0,摩托車,2.265625,-2.15625,0.0002560892,0,0.19464757335368088
+zh_human_0139,0139,Philosophy and religion,zh,human,human,human,0,邪教,2.34375,-2.046875,0.00027149764,0,0.27409234434799673
+zh_human_0144,0144,Society and social sciences,zh,human,human,human,0,動機,2.390625,-2.015625,0.00026368094,0,0.4200170445244154
+zh_human_0150,0150,Everyday life,zh,human,human,human,0,離婚,2.21875,-2.078125,0.00032351047,0,0.41364647611159333
+zh_human_0152,0152,Biology and health sciences,zh,human,human,human,0,營養不良,2.484375,-1.9140625,0.00026756088,0,0.5073589462305812
+zh_human_0155,0155,Mathematics,zh,human,human,human,0,幾何學,2.28125,-1.859375,0.00043326002,0,0.36636653271583286
+zh_human_0160,0160,Society and social sciences,zh,human,human,human,0,人格,2.3125,-2.0625,0.00027954602,0,0.4097594861387636
+zh_human_0165,0165,History,zh,human,human,human,0,印度河流域文明,2.125,-2.171875,0.00032351047,0,0.3098521301112865
+zh_human_0168,0168,Technology,zh,human,human,human,0,馴化,2.109375,-2.03125,0.00043326002,0,0.33262479999395544
+zh_human_0171,0171,Physical sciences,zh,human,human,human,0,催化,2.234375,-1.78125,0.0005473003,0,0.3446141332952622
+zh_human_0178,0178,Physical sciences,zh,human,human,human,0,岩石行星,2.3125,-1.8671875,0.00040274925,0,0.32215546356122265
+zh_human_0179,0179,Everyday life,zh,human,human,human,0,乾酪,1.9921875,-2.109375,0.00046608102,0,0.35379818728094076
+zh_human_0182,0182,Geography,zh,human,human,human,0,塞拉多,2.15625,-1.984375,0.00043326002,0,0.3489631242507376
+zh_human_0188,0188,Philosophy and religion,zh,human,human,human,0,現實,2.109375,-2.03125,0.00043326002,0,0.3226077346058912
+zh_human_0189,0189,History,zh,human,human,human,0,教宗國,2.234375,-2.265625,0.0002212853,0,0.2371696751946777
+zh_human_0191,0191,Physical sciences,zh,human,human,human,0,物理學,2.140625,-1.734375,0.0007118217,0,0.4221817434071844
+zh_human_0205,0205,Philosophy and religion,zh,human,human,human,0,自然主義,2.234375,-2.0625,0.00032351047,0,0.3146238326997776
+zh_human_0210,0210,Physical sciences,zh,human,human,human,0,沉積岩,2.4375,-1.9453125,0.00027549255,0,0.2377983143283654
+zh_human_0212,0212,Arts,zh,human,human,human,0,表演藝術,2.21875,-1.875,0.0004729378,0,0.2883212562288266
+zh_human_0258,0258,Everyday life,zh,human,human,human,0,籃球,2.234375,-2.0625,0.00032351047,0,0.18744274014727447
+zh_human_0261,0261,Biology and health sciences,zh,human,human,human,0,腎上腺素,2.078125,-2.140625,0.00037438652,0,0.3316996833477891
+zh_human_0268,0268,Mathematics,zh,human,human,human,0,司徒頓t檢定,2.046875,-2.0,0.00051624695,0,0.32115752864658437
+zh_human_0277,0277,Biology and health sciences,zh,human,human,human,0,生物分類學,2.140625,-2.109375,0.00035314067,0,0.31873957443249373
+zh_human_0283,0283,Arts,zh,human,human,human,0,新藝術運動,2.25,-2.03125,0.0003331003,0,0.4467906399148718
+zh_human_0285,0285,Philosophy and religion,zh,human,human,human,0,該隱與亞伯,1.9765625,-1.8984375,0.000711822,0,0.27435801975782953
+zh_gemini_0003,0003,Society and social sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,殺人,-2.453125,0.44335938,0.99557906,1,0.5484049942632228
+zh_gemini_0010,0010,Society and social sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,泰米爾語,-2.578125,0.6171875,0.99746704,1,0.7835493132690184
+zh_gemini_0025,0025,Geography,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,巴布亞新幾內亞,-2.703125,0.59375,0.9979043,1,0.6247442555759992
+zh_gemini_0031,0031,Technology,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,協調世界時,-2.640625,0.671875,0.9979645,1,0.7322513052667625
+zh_gemini_0033,0033,History,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,絲綢之路,-2.59375,0.68359375,0.9978265,1,0.696414803352224
+zh_gemini_0034,0034,Everyday life,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,國家冰球聯盟,-2.5625,0.62109375,0.9974111,1,0.6929231538603249
+zh_gemini_0051,0051,Biology and health sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,河馬,-2.703125,0.66015625,0.9981487,1,0.4910544893973072
+zh_gemini_0078,0078,Mathematics,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,坐標系,-2.4375,0.65234375,0.9969164,1,0.693156527619614
+zh_gemini_0083,0083,Technology,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,運輸,-2.34375,0.66796875,0.996433,1,0.8663909712479708
+zh_gemini_0090,0090,Biology and health sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,肺魚,-2.546875,0.67578125,0.997593,1,0.5706688445648667
+zh_gemini_0093,0093,Arts,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,七武士,-2.46875,0.65625,0.99711204,1,0.68692207563249
+zh_gemini_0100,0100,Technology,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,救護車,-2.46875,0.65625,0.99711204,1,0.5669038589468618
+zh_gemini_0139,0139,Philosophy and religion,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,邪教,-2.515625,0.70703125,0.997593,1,0.7509269526395637
+zh_gemini_0144,0144,Society and social sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,動機,-2.625,0.75,0.9981887,1,0.6838878838771744
+zh_gemini_0150,0150,Everyday life,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,離婚,-2.5625,0.5390625,0.9969831,1,0.5548903198485311
+zh_gemini_0155,0155,Mathematics,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,幾何學,-2.484375,0.6953125,0.99739206,1,0.8148030637977004
+zh_gemini_0160,0160,Society and social sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,人格,-2.5625,0.7265625,0.99787354,1,0.7364045752412924
+zh_gemini_0165,0165,History,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,印度河流域文明,-2.59375,0.6796875,0.99781066,1,0.742961086600026
+zh_gemini_0168,0168,Technology,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,馴化,-2.53125,0.6640625,0.99746704,1,0.7941719193929377
+zh_gemini_0178,0178,Physical sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,岩石行星,-1.234375,-0.43164062,0.8177627,0,0.5954632462163995
+zh_gemini_0179,0179,Everyday life,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,乾酪,-2.46875,0.62890625,0.99696106,1,0.7833238626969505
+zh_gemini_0182,0182,Geography,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,塞拉多,-2.453125,0.66796875,0.99709094,1,0.7380937089784407
+zh_gemini_0188,0188,Philosophy and religion,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,現實,-2.609375,0.55078125,0.9972953,1,0.6995285610730354
+zh_gemini_0191,0191,Physical sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,物理學,-2.390625,0.66796875,0.9967315,1,0.7673089101076257
+zh_gemini_0212,0212,Arts,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,表演藝術,-2.375,0.6640625,0.9966102,1,0.8361228487294119
+zh_gemini_0258,0258,Everyday life,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,籃球,-2.578125,0.6796875,0.9977458,1,0.6567296678419674
+zh_gemini_0261,0261,Biology and health sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,腎上腺素,-2.5,0.65625,0.99727565,1,0.6808578158829311
+zh_gemini_0277,0277,Biology and health sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,生物分類學,-2.40625,0.66796875,0.99682534,1,0.8314275237635924
+zh_gemini_0283,0283,Arts,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,新藝術運動,-2.703125,0.6875,0.9982407,1,0.7345963909272522
+zh_gemini_0285,0285,Philosophy and religion,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,該隱與亞伯,-2.609375,0.37695312,0.9962603,1,0.5707650289133077
+zh_gemini_0035,0035,Philosophy and religion,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,懷疑論,-2.546875,0.67578125,0.997593,1,0.7391246399788644
+zh_gemini_0068,0068,Technology,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,遺傳指紋分析,-2.390625,0.63671875,0.9965354,1,0.7236214184565404
+zh_gemini_0171,0171,Physical sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,催化,-2.59375,0.71484375,0.99794966,1,0.7199445017137006
+zh_gemini_0205,0205,Philosophy and religion,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,自然主義,-2.5625,0.74609375,0.99794966,1,0.8275421758581637
+zh_gemini_0268,0268,Mathematics,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,司徒頓t檢定,-2.65625,0.4140625,0.9968021,1,0.5163996334970216
+zh_gemini_0210,0210,Physical sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,沉積岩,-2.5625,0.6796875,0.9976792,1,0.7120161044500269
+zh_gemini_0079,0079,History,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,諾曼人,-2.5625,0.58203125,0.9972154,1,0.6539203290532934
+zh_gemini_0152,0152,Biology and health sciences,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,營養不良,-2.578125,0.71875,0.9979043,1,0.6178366715389291
+zh_gemini_0133,0133,Technology,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,摩托車,-2.75,0.78515625,0.99865687,1,0.7349034353739903
+zh_gemini_0189,0189,History,zh,gemini,gemini:gemini-3.5-flash-lite,ai,1,教宗國,-1.859375,-0.15917969,0.96006244,1,0.5330814119644047
+zh_qwen_0003,0003,Society and social sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,殺人,-2.640625,0.6875,0.99802303,1,0.5576652941190757
+zh_qwen_0025,0025,Geography,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,巴布亞新幾內亞,-2.609375,0.62109375,0.9976279,1,0.6233288679136967
+zh_qwen_0031,0031,Technology,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,協調世界時,-2.4375,0.6484375,0.9968939,1,0.8259193802805775
+zh_qwen_0033,0033,History,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,絲綢之路,-2.46875,0.65625,0.99711204,1,0.734506971731903
+zh_qwen_0051,0051,Biology and health sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,河馬,-2.71875,0.66015625,0.99820185,1,0.46532384026879997
+zh_qwen_0068,0068,Technology,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,遺傳指紋分析,-2.390625,0.6171875,0.996407,1,0.7535314796156947
+zh_qwen_0079,0079,History,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,諾曼人,-2.59375,0.6640625,0.9977458,1,0.7908759192118944
+zh_qwen_0083,0083,Technology,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,運輸,-2.3125,0.6640625,0.9961916,1,0.8594579392190583
+zh_qwen_0090,0090,Biology and health sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,肺魚,-2.625,0.6640625,0.99787354,1,0.591036416398622
+zh_qwen_0100,0100,Technology,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,救護車,-2.4375,0.671875,0.99702674,1,0.7673243255688376
+zh_qwen_0133,0133,Technology,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,摩托車,-2.46875,0.68359375,0.99725574,1,0.7091758935848635
+zh_qwen_0139,0139,Philosophy and religion,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,邪教,-2.53125,0.73828125,0.9977946,1,0.7578228515490685
+zh_qwen_0150,0150,Everyday life,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,離婚,-2.640625,0.6953125,0.99805164,1,0.64274132486024
+zh_qwen_0155,0155,Mathematics,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,幾何學,-2.359375,0.671875,0.9965605,1,0.834136253010629
+zh_qwen_0160,0160,Society and social sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,人格,-2.328125,0.671875,0.99635434,1,0.7933694327189948
+zh_qwen_0165,0165,History,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,印度河流域文明,-2.59375,0.68359375,0.9978265,1,0.6276284541120745
+zh_qwen_0171,0171,Physical sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,催化,-2.453125,0.62109375,0.99682534,1,0.7367661963836492
+zh_qwen_0178,0178,Physical sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,岩石行星,-2.546875,0.625,0.9973539,1,0.5798089684615304
+zh_qwen_0179,0179,Everyday life,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,乾酪,-2.46875,0.65234375,0.99709094,1,0.7531574611803565
+zh_qwen_0182,0182,Geography,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,塞拉多,-2.484375,0.6328125,0.9970697,1,0.6753691800376475
+zh_qwen_0188,0188,Philosophy and religion,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,現實,-2.390625,0.70703125,0.99696106,1,0.8040763535257479
+zh_qwen_0189,0189,History,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,教宗國,-2.53125,0.6015625,0.9971539,1,0.6251830976501431
+zh_qwen_0191,0191,Physical sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,物理學,-2.328125,0.6484375,0.9961916,1,0.8015593207220271
+zh_qwen_0205,0205,Philosophy and religion,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,自然主義,-2.46875,0.6875,0.99727565,1,0.8081943692386567
+zh_qwen_0210,0210,Physical sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,沉積岩,-2.59375,0.6796875,0.99781066,1,0.6944232868919291
+zh_qwen_0212,0212,Arts,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,表演藝術,-2.390625,0.65234375,0.9966349,1,0.8065410163989235
+zh_qwen_0258,0258,Everyday life,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,籃球,-2.484375,0.6328125,0.9970697,1,0.7913527520878806
+zh_qwen_0268,0268,Mathematics,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,司徒頓t檢定,-2.703125,0.5234375,0.99761045,1,0.6405495672472873
+zh_qwen_0277,0277,Biology and health sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,生物分類學,-2.390625,0.66796875,0.9967315,1,0.8276033672278192
+zh_qwen_0283,0283,Arts,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,新藝術運動,-2.5,0.67578125,0.9973731,1,0.7717923003026403
+zh_qwen_0285,0285,Philosophy and religion,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,該隱與亞伯,-1.46875,-0.62890625,0.82787824,0,0.5315902156632767
+zh_qwen_0034,0034,Everyday life,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,國家冰球聯盟,-2.421875,0.640625,0.9967552,1,0.6931445799793735
+zh_qwen_0078,0078,Mathematics,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,坐標系,-2.34375,0.62890625,0.9961637,1,0.6125454965731231
+zh_qwen_0152,0152,Biology and health sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,營養不良,-2.5625,0.6875,0.99771273,1,0.7412340152565072
+zh_qwen_0261,0261,Biology and health sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,腎上腺素,-2.484375,0.66015625,0.9972154,1,0.6844582512412256
+zh_qwen_0093,0093,Arts,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,七武士,-2.40625,0.640625,0.9966593,1,0.7777193093440344
+zh_qwen_0144,0144,Society and social sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,動機,-2.53125,0.66796875,0.9974854,1,0.6722626091668616
+zh_qwen_0168,0168,Technology,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,馴化,-2.4375,0.65625,0.9969388,1,0.8359118271323578
+zh_qwen_0010,0010,Society and social sciences,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,泰米爾語,-2.46875,0.63671875,0.9970049,1,0.8482144410919463
+zh_qwen_0035,0035,Philosophy and religion,zh,qwen,qwen:qwen/qwen3.8-27b,ai,1,懷疑論,-2.5,0.625,0.99711204,1,0.8510724426373054

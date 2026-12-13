@@ -1,0 +1,45 @@
+[19:59:50] Google Drive mounted successfully. Output directory: /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944
+[20:00:21] Uploaded archive saved: MLFinal_datasets.zip (3.23 MB | SHA256: af4f1b9efbef33bc...)
+[20:00:21] Dataset archive extracted cleanly.
+[20:00:29] Hardware Ready | GPU: NVIDIA L4 (CC 8.9, 22.03 GB VRAM) | PyTorch: 2.14.1+cu130 | Transformers: 5.23.0 | BF16 Native: True | TF32 (Matmul=True, cuDNN=True)
+[20:00:29] Loaded topics_shared.csv (300 parallel cross-lingual topics).
+[20:00:30] Zero-Leakage Partition Verified | Train: 1436 rows (160 shared topics) | Val: 359 rows (40 shared topics) | Test (Seen+OOD): 1495 rows (100 shared topics)
+[20:00:30] Generator Breakdown Across Splits:
+language                     en   id   zh
+final_partition gen_family               
+test            claude      100  100  100
+                gemini      100   95  100
+                gpt         100  100  100
+                human       100  100  100
+                qwen        100  100  100
+train           gemini      160  156  160
+                human       160  160  160
+                qwen        160  160  160
+val             gemini       40   39   40
+                human        40   40   40
+                qwen         40   40   40
+[20:00:30] Training Surface Stylometric Baseline (Char 2-5 n-gram TF-IDF + Balanced Logistic Regression)...
+[20:00:44] Baseline Ready | Val ROC-AUC: 0.9949 | Val FPR@95%TPR: 0.0417 | Val Optimal Thr: 0.484
+[20:00:44] Loading Multilingual Tokenizer & Backbone: microsoft/mdeberta-v3-base
+[20:00:47] Loaded Native C++ SentencePiece Tokenizer for microsoft/mdeberta-v3-base | vocab_size=250101 | pad=0, cls=1, sep=2, unk=3 | pieces[0:5]=['[PAD]', '[CLS]', '[SEP]', '[UNK]', '<0x00>']
+[20:00:47] Pre-Tokenization Complete | Max observed sequence length: 430 subwords (limit=512, truncated_samples=0, max_token_id=249757)
+[20:01:06] Model Initialized & BF16 Forward Probe Passed (278.2M params) | Master Weights Verified 100% FP32 | GradScaler=DISABLED
+[20:01:06] Class-Weighted CE Configured | w_human=1.4958, w_ai=0.7510, label_smoothing=0.05
+[20:01:06] Optimizer Ready (fused_adamw=True) | Micro-Batch=16 x Accum=2 -> Effective Batch=32 | Total Steps=225 (Warmup=22)
+[20:01:45] Epoch 1/5 (38.3s) | Train Loss: 0.4608 | Val Loss: 0.2179 | Val AUC: 0.9970 | Val FPR@95%TPR: 0.0167 | Val Macro-F1: 0.9395 | Peak VRAM: 12.48 GB  <-- BEST
+[20:02:24] Epoch 2/5 (38.0s) | Train Loss: 0.1826 | Val Loss: 0.2366 | Val AUC: 0.9995 | Val FPR@95%TPR: 0.0000 | Val Macro-F1: 0.9548 | Peak VRAM: 12.48 GB  <-- BEST
+[20:03:04] Epoch 3/5 (39.4s) | Train Loss: 0.1562 | Val Loss: 0.1507 | Val AUC: 0.9999 | Val FPR@95%TPR: 0.0000 | Val Macro-F1: 0.9906 | Peak VRAM: 12.48 GB  <-- BEST
+[20:03:43] Epoch 4/5 (38.6s) | Train Loss: 0.1409 | Val Loss: 0.1596 | Val AUC: 0.9999 | Val FPR@95%TPR: 0.0000 | Val Macro-F1: 0.9874 | Peak VRAM: 12.48 GB
+[20:04:21] Epoch 5/5 (37.9s) | Train Loss: 0.1373 | Val Loss: 0.1638 | Val AUC: 0.9999 | Val FPR@95%TPR: 0.0000 | Val Macro-F1: 0.9874 | Peak VRAM: 12.48 GB
+[20:04:21] Restored Best Validation Checkpoint from Epoch 3.
+[20:04:24] Validation Calibration Complete (Zero Test Peek) | Optimal Temp T*=0.5347 | Val Optimal Macro-F1 Thr tau*=0.8740 | Val 95%-TPR Thr tau_95=0.9958
+[20:04:28] Saved best neural model weights and tokenizer to Google Drive checkpoints/.
+[20:04:41] Computing Conference Metrics & 1000-Resample Stratified Bootstrap 95% CIs...
+[20:07:06] Rendering 300-DPI Publication Figures (PNG + PDF) to Google Drive figures/...
+[20:07:13] ==================================================================================
+[20:07:13] ALL EXPERIMENTS & ARTIFACTS COMPLETED AND VERIFIED ON GOOGLE DRIVE!
+[20:07:13] Drive Folder : /content/drive/MyDrive/G30_Multilingual_AI_Detection/run_20261202_195944
+[20:07:13] mDeBERTa-v3  | Seen AUC=0.9994 (FPR@95%TPR=0.00%) -> Unseen OOD AUC=0.9817 (FPR@95%TPR=5.33%)
+[20:07:13] Char-TFIDF   | Seen AUC=0.9914 (FPR@95%TPR=4.33%) -> Unseen OOD AUC=0.9160 (FPR@95%TPR=39.33%)
+[20:07:13] ==================================================================================
+[20:07:13] Finalizing Google Drive persistence (status=SUCCESS)...
